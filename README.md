@@ -2,7 +2,10 @@
 ## 无线电干扰源的快速自动定位与清除 —— 完整建模、求解与验证
 
 本仓库包含 B 题从**几何建模 → 算法设计 → 高保真模拟器 → 演练统计 → 多方法检验 → 三项模型改进 → 正式测试方案**
-的全过程代码、中间结果与最终文档，可一键复现全部数字（含问题 3/4 的表 1 填报流程与实机运行程序）。
+的全过程代码、中间结果与最终文档。第 5 节按阶段列出了复现实验所需的命令；官方模拟器需单独取得参赛队权限。
+
+
+**快速入口：** [v2 建模说明](docs/B题_建模与求解说明文档_v2.md) · [多轮测试报告](docs/B题_系统性多轮测试报告.md) · [完整统计表](outputs/results/sweep_table.md)
 
 ---
 
@@ -121,7 +124,7 @@
 
 ## 5 复现步骤
 
-环境：Python 3.12 + NumPy / SciPy / Matplotlib（文档 PDF 另需 pandoc + MacTeX/TeX Live）。
+本地数值实验需要 Python 3.12、NumPy、SciPy 和 Matplotlib；不需要官方模拟器账号。下面的命令在 Bash 等兼容 shell 中从仓库根目录起步。文档 PDF 另外使用 Pandoc、`latexmk` 和 XeLaTeX（见 `outputs/code/build_pdf_v2.py`）。
 
 ```bash
 cd work
